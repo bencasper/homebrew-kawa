@@ -1,6 +1,6 @@
 cask "kawa-silicon" do
-  version "1.1.0-apple-silicon.1"
-  sha256 "664606057fdd6f8288ce9cd2bb464ee717e116f20cc2796ee5496c4d281ed824"
+  version "1.1.0-apple-silicon.2"
+  sha256 "428ff978f4a102d476601889cc73dc4f1c3c12383ea873fa534b918baa10ea8e"
 
   url "https://github.com/bencasper/kawa/releases/download/v#{version}/Kawa.zip"
   name "Kawa (Apple Silicon preview)"

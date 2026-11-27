@@ -18,4 +18,4 @@ installation is present, back it up and remove or relocate it before installing
 this preview. Existing preferences may be shared with the original app.
 
 For release details and source code, see the
-[fork release](https://github.com/bencasper/kawa/releases/tag/v1.1.0-apple-silicon.1).
+[fork release](https://github.com/bencasper/kawa/releases/tag/v1.1.0-apple-silicon.2).
