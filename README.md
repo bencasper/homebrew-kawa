@@ -4,6 +4,8 @@ This tap distributes an unofficial universal preview of
 [Kawa](https://github.com/bencasper/kawa) for macOS 12 or later.
 
 ```sh
+brew tap bencasper/kawa
+brew trust --cask bencasper/kawa/kawa-silicon
 brew install --cask bencasper/kawa/kawa-silicon
 ```
 

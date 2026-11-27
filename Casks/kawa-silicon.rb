@@ -7,7 +7,7 @@ cask "kawa-silicon" do
   desc "Unofficial universal build of the Kawa input source switcher"
   homepage "https://github.com/bencasper/kawa"
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "Kawa.app"
 
